@@ -1,0 +1,123 @@
+[
+  {
+    "id": 1,
+    "title": "Foster Farms Takeout Crispy Classic",
+    "category": "Baking material",
+    "brand": "Country Crock",
+    "price": 17.85,
+    "old_price": 19.80,
+    "discount": "10%",
+    "image": "https://i.ibb.co/9kH9p0XQ/1.png",
+    "tag": "Hot",
+    "stock": 25
+  },
+  {
+    "id": 2,
+    "title": "Organic Cogie Grade A Large Eggs",
+    "category": "Baking material",
+    "brand": "Hamper Hel",
+    "price": 21.00,
+    "old_price": 24.00,
+    "discount": "13%",
+    "image": "https://i.ibb.co/vC0WR2n4/2.png",
+    "tag": "New",
+    "stock": 40
+  },
+  {
+    "id": 3,
+    "title": "Hoageen Caramel Cone Ice Cream Board",
+    "category": "Baking material",
+    "brand": "Hamper Hel",
+    "price": 22.85,
+    "old_price": 24.00,
+    "discount": "6%",
+    "image": "https://i.ibb.co/4nY4hV1q/3.png",
+    "tag": "Sale",
+    "stock": 30
+  },
+  {
+    "id": 4,
+    "title": "Seeds of Change Organic Red Rice",
+    "category": "Fresh fruits",
+    "brand": "NestFood",
+    "price": 28.85,
+    "old_price": 32.00,
+    "discount": "15%",
+    "image": "https://i.ibb.co/4gtjFhGW/7.png",
+    "tag": "Hot",
+    "stock": 20
+  },
+  {
+    "id": 5,
+    "title": "Angie’s Sweet & Salty Kettle Corn",
+    "category": "Fresh fruits",
+    "brand": "Country Crock",
+    "price": 14.85,
+    "old_price": 15.90,
+    "discount": "8%",
+    "image": "https://i.ibb.co/3YfFRph8/10.png",
+    "tag": "New",
+    "stock": 35
+  },
+  {
+    "id": 6,
+    "title": "Fresh Blueberry Pack 500g",
+    "category": "Fresh fruits",
+    "brand": "Wonderful",
+    "price": 11.50,
+    "old_price": 13.00,
+    "discount": "12%",
+    "image": "https://i.ibb.co/q3KCqMjS/5.png",
+    "tag": "Sale",
+    "stock": 50
+  },
+  {
+    "id": 7,
+    "title": "Gorton's Beer Battered Fish Fillets",
+    "category": "Fresh seafood",
+    "brand": "Hamper Hel",
+    "price": 23.85,
+    "old_price": 25.00,
+    "discount": "5%",
+    "image": "https://i.ibb.co/XGYYZqC/6.png",
+    "tag": "New",
+    "stock": 28
+  },
+  {
+    "id": 8,
+    "title": "Canadia Dry Ginger Ale - 2L Bottle",
+    "category": "Fresh seafood",
+    "brand": "Hamper Hel",
+    "price": 32.85,
+    "old_price": 35.00,
+    "discount": "7%",
+    "image": "https://i.ibb.co/Wvt3TSn5/8.png",
+    "tag": "Sale",
+    "stock": 15
+  },
+  {
+    "id": 9,
+    "title": "Yulha Nuga Seafoods Stuffed Alaska",
+    "category": "Clothing and beauty",
+    "brand": "Hamper Hel",
+    "price": 35.85,
+    "old_price": 37.00,
+    "discount": "6%",
+    "image": "https://i.ibb.co/DDDKwgDF/4.png",
+    "tag": "Hot",
+    "stock": 18
+  },
+  {
+    "id": 10,
+    "title": "Natura Herbal Skin Glow Cream",
+    "category": "Clothing and beauty",
+    "brand": "Pure Beauty",
+    "price": 18.50,
+    "old_price": 22.00,
+    "discount": "16%",
+    "image": "https://i.ibb.co/j9b4xmMx/9.png",
+    "tag": "New",
+    "stock": 22
+  }
+]
+
